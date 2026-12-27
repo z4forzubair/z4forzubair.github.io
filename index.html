@@ -279,6 +279,7 @@
   .tool-title { font-size: 1.125rem; font-weight: 600; line-height: 1.3; letter-spacing: -.005em; }
   .tool-desc { max-width: 28em; margin-top: .3rem; font-size: 1rem; }
   .merged { max-width: 36em; margin-top: clamp(2.25rem, 4vw, 3rem); }
+  .fixes { margin-top: 1.6rem; }
 
   @media (min-width: 600px) {
     .tools { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -572,7 +573,42 @@
             <p class="tool-desc">Researches how big a market is and gives a source for every number it finds.</p>
           </li>
         </ul>
-        <p class="merged">I also have 30+ pull requests merged into other open-source projects, including <a class="link" href="https://github.com/modelcontextprotocol/typescript-sdk/pull/3404" target="_blank" rel="noopener">MCP TypeScript SDK</a>, <a class="link" href="https://github.com/langgenius/dify/pull/47552" target="_blank" rel="noopener">Dify</a>, <a class="link" href="https://github.com/python-pillow/Pillow/pull/11028" target="_blank" rel="noopener">Pillow</a>, <a class="link" href="https://github.com/Unstructured-IO/unstructured/pull/4975" target="_blank" rel="noopener">Unstructured</a>, <a class="link" href="https://github.com/opendatalab/MinerU/pull/5897" target="_blank" rel="noopener">MinerU</a>, <a class="link" href="https://github.com/mindee/doctr/pull/2290" target="_blank" rel="noopener">docTR</a>, <a class="link" href="https://github.com/comet-ml/opik/pull/10643" target="_blank" rel="noopener">Opik</a>, <a class="link" href="https://github.com/embeddings-benchmark/mteb/pull/6556" target="_blank" rel="noopener">MTEB</a>, <a class="link" href="https://github.com/HKUDS/RAG-Anything/pull/595" target="_blank" rel="noopener">RAG-Anything</a> and <a class="link" href="https://github.com/assafelovic/gpt-researcher/pull/2607" target="_blank" rel="noopener">GPT Researcher</a>.</p>
+        <p class="merged">I also fix bugs in projects that other teams maintain. 30+ of my pull requests are merged, across 20+ projects. Some recent ones:</p>
+        <ul class="tools fixes" role="list">
+          <li>
+            <h3 class="tool-title"><a class="link" href="https://github.com/modelcontextprotocol/typescript-sdk/pull/3404" target="_blank" rel="noopener">MCP TypeScript SDK</a></h3>
+            <p class="tool-desc">The v1 to v2 upgrade tool now keeps a tool’s annotations. Before, it mixed them into the input schema.</p>
+          </li>
+          <li>
+            <h3 class="tool-title"><a class="link" href="https://github.com/langgenius/dify/pull/47552" target="_blank" rel="noopener">Dify</a></h3>
+            <p class="tool-desc">Swagger 2.0 API files can now be imported as custom tools. Before, valid files failed.</p>
+          </li>
+          <li>
+            <h3 class="tool-title"><a class="link" href="https://github.com/assafelovic/gpt-researcher/pull/2607" target="_blank" rel="noopener">GPT Researcher</a></h3>
+            <p class="tool-desc">PDF links that don’t end in .pdf, such as arXiv links, are now read. Before, they were skipped.</p>
+          </li>
+          <li>
+            <h3 class="tool-title"><a class="link" href="https://github.com/HKUDS/RAG-Anything/pull/571" target="_blank" rel="noopener">RAG-Anything</a></h3>
+            <p class="tool-desc">A line that starts with inline code no longer hides the headings and images after it.</p>
+          </li>
+          <li>
+            <h3 class="tool-title"><a class="link" href="https://github.com/comet-ml/opik/pull/9932" target="_blank" rel="noopener">Opik</a></h3>
+            <p class="tool-desc">Filtering an experiment export by feedback score now returns the right traces.</p>
+          </li>
+          <li>
+            <h3 class="tool-title"><a class="link" href="https://github.com/Unstructured-IO/unstructured/pull/4975" target="_blank" rel="noopener">Unstructured</a></h3>
+            <p class="tool-desc">US phone numbers are now found anywhere in a text, not only at the end.</p>
+          </li>
+          <li>
+            <h3 class="tool-title"><a class="link" href="https://github.com/opendatalab/MinerU/pull/5897" target="_blank" rel="noopener">MinerU</a></h3>
+            <p class="tool-desc">In watched folders, files moved to hidden folders such as .trash are no longer indexed.</p>
+          </li>
+          <li>
+            <h3 class="tool-title"><a class="link" href="https://github.com/mindee/doctr/pull/2290" target="_blank" rel="noopener">docTR</a></h3>
+            <p class="tool-desc">Formulas now appear when a page is rebuilt as an image. Before, they were left out.</p>
+          </li>
+        </ul>
+        <p class="merged">More merged fixes are in <a class="link" href="https://github.com/embeddings-benchmark/mteb/pull/6556" target="_blank" rel="noopener">MTEB</a>, <a class="link" href="https://github.com/python-pillow/Pillow/pull/11028" target="_blank" rel="noopener">Pillow</a>, <a class="link" href="https://github.com/pikepdf/pikepdf/pull/801" target="_blank" rel="noopener">pikepdf</a>, <a class="link" href="https://github.com/camelot-dev/camelot/pull/937" target="_blank" rel="noopener">Camelot</a>, <a class="link" href="https://github.com/py-pdf/fpdf2/pull/2330" target="_blank" rel="noopener">fpdf2</a>, <a class="link" href="https://github.com/invoice-x/invoice2data/pull/840" target="_blank" rel="noopener">invoice2data</a>, <a class="link" href="https://github.com/LearningCircuit/local-deep-research/pull/11815" target="_blank" rel="noopener">Local Deep Research</a>, <a class="link" href="https://github.com/MODSetter/SurfSense/pull/2561" target="_blank" rel="noopener">SurfSense</a>, <a class="link" href="https://github.com/usememos/memos/pull/6892" target="_blank" rel="noopener">Memos</a>, <a class="link" href="https://github.com/nats-io/nats.py/pull/1172" target="_blank" rel="noopener">NATS.py</a> and <a class="link" href="https://github.com/ruvnet/ruflo/pull/5224" target="_blank" rel="noopener">Ruflo</a>. <a class="link" href="https://github.com/search?q=author%3Az4forzubair+is%3Apr+is%3Amerged+-user%3Az4forzubair+-org%3ACogent-Labs-Inc&amp;type=pullrequests" target="_blank" rel="noopener">See all of them on GitHub</a>.</p>
       </div>
     </div>
   </section>
