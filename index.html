@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Muhammad Zubair | Lead GenAI Engineer</title>
-<meta name="description" content="Muhammad Zubair, Lead GenAI Engineer at SortUp. I build AI agents, RAG pipelines, MCP tooling and document intelligence systems that run in production.">
+<title>Muhammad Zubair | Senior Generative AI Engineer</title>
+<meta name="description" content="Muhammad Zubair, Senior Generative AI Engineer at SortUp. I build AI agents, RAG pipelines, MCP tooling and document intelligence systems that run in production.">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://z4forzubair.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://z4forzubair.github.io/">
-<meta property="og:title" content="Muhammad Zubair | Lead GenAI Engineer">
+<meta property="og:title" content="Muhammad Zubair | Senior Generative AI Engineer">
 <meta property="og:description" content="I build AI systems that run in production: agents, RAG pipelines, MCP tooling and document intelligence.">
 <meta property="og:image" content="https://z4forzubair.github.io/zubair.jpg">
 <meta property="og:image:alt" content="Muhammad Zubair">
@@ -274,6 +274,16 @@
     transition-delay: .35s;
   }
 
+  /* Open source */
+  .tools { display: grid; gap: 1.6rem var(--gap); }
+  .tool-title { font-size: 1.125rem; font-weight: 600; line-height: 1.3; letter-spacing: -.005em; }
+  .tool-desc { max-width: 28em; margin-top: .3rem; font-size: 1rem; }
+  .merged { max-width: 36em; margin-top: clamp(2.25rem, 4vw, 3rem); }
+
+  @media (min-width: 600px) {
+    .tools { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
   /* About */
   .prose { max-width: 36em; }
   .prose p + p { margin-top: 1em; }
@@ -384,6 +394,7 @@
     <h1 class="brand"><a href="#top">Muhammad Zubair</a></h1>
     <nav class="site-nav" aria-label="Main">
       <a href="#work">Work</a>
+      <a href="#open-source">Open source</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
       <a class="nav-cta" href="https://calendly.com/zubair-r-sortup/30min" target="_blank" rel="noopener">Book a call</a>
@@ -393,14 +404,14 @@
 
 <main>
   <section class="wrap hero" aria-label="Introduction">
-    <p class="lede">I build AI systems that run in production. A few of them: <span class="claim">an obituary writer for the funeral industry</span><sup class="cites"><a href="#ref-1" data-source="MomentsWriter, momentswriter.ai" aria-label="Project 1: MomentsWriter">1</a></sup>, <span class="claim">a self-healing network agent</span><sup class="cites"><a href="#ref-2" data-source="Nanites, nanites.ai" aria-label="Project 2: Nanites">2</a></sup>, <span class="claim">a fine-tuned model that turns construction PDFs into ERP-ready JSON</span><sup class="cites"><a href="#ref-3" data-source="Estimate AI, squidpdfai.com" aria-label="Project 3: Estimate AI">3</a></sup>, and <span class="claim">a voice-enabled clinical agent on Google Play</span><sup class="cites"><a href="#ref-4" data-source="Dr. C, on Google Play" aria-label="Project 4: Dr. C">4</a></sup>.</p>
+    <p class="lede">I build AI systems that run in production. A few of them: <span class="claim">an obituary writer for the funeral industry</span><sup class="cites"><a href="#ref-1" data-source="MomentsWriter, momentswriter.ai" aria-label="Project 1: MomentsWriter">1</a></sup>, <span class="claim">a fine-tuned model that turns construction PDFs into ERP-ready JSON</span><sup class="cites"><a href="#ref-2" data-source="Estimate AI, squidpdfai.com" aria-label="Project 2: Estimate AI">2</a></sup>, <span class="claim">a voice-enabled clinical agent on Google Play</span><sup class="cites"><a href="#ref-3" data-source="Dr. C, on Google Play" aria-label="Project 3: Dr. C">3</a></sup>, and <span class="claim">a budgeting app you can use from Claude or ChatGPT</span><sup class="cites"><a href="#ref-4" data-source="MoniLoop, on Google Play" aria-label="Project 4: MoniLoop">4</a></sup>.</p>
 
     <div class="grid">
       <div class="g-main hero-meta">
-        <p>Lead GenAI Engineer at SortUp, working on agents, RAG pipelines, MCP tooling and document intelligence. I can build your system end to end, work with your team on the architecture, or help you think through a hard problem.</p>
+        <p>Senior Generative AI Engineer at SortUp, working on agents, RAG pipelines, MCP tooling and document intelligence. I can build your system end to end, work with your team on the architecture, or help you think through a hard problem.</p>
         <div class="actions">
           <a class="button" href="https://calendly.com/zubair-r-sortup/30min" target="_blank" rel="noopener">Book a free 30-minute call</a>
-          <span class="or">or email <a class="link" href="mailto:zubair.r.sortup@gmail.com">zubair.r.sortup@gmail.com</a></span>
+          <span class="or">or email <a class="link" href="mailto:mzubair.genai@gmail.com">mzubair.genai@gmail.com</a></span>
         </div>
       </div>
     </div>
@@ -410,7 +421,7 @@
     <div class="grid">
       <div class="g-side sticky">
         <h2 id="work-h">Selected work</h2>
-        <p class="note"><span data-count>12</span> of the 20+ AI systems I’ve shipped across 10+ industries. All of them are production systems with real clients and real traffic.</p>
+        <p class="note"><span data-count>15</span> of the 20+ AI systems I’ve shipped across 10+ industries. Most are client systems in production. MoniLoop and Gryter are products I built or co-built.</p>
       </div>
 
       <ol class="g-main refs" role="list">
@@ -424,92 +435,145 @@
 
         <li class="ref" id="ref-2">
           <span class="ref-n">2</span>
-          <h3 class="ref-title"><a href="https://www.nanites.ai/" target="_blank" rel="noopener">Nanites</a></h3>
-          <p class="ref-meta">Network operations, live at nanites.ai</p>
-          <p class="ref-desc">Autonomous, self-healing agent that detects and resolves network faults without human intervention, monitored through Grafana.</p>
-          <p class="ref-stack">LangGraph, ReAct agent, LangSmith, Grafana</p>
-        </li>
-
-        <li class="ref" id="ref-3">
-          <span class="ref-n">3</span>
           <h3 class="ref-title"><a href="https://squidpdfai.com/" target="_blank" rel="noopener">Estimate AI</a></h3>
           <p class="ref-meta">Construction, live at squidpdfai.com</p>
           <p class="ref-desc">Fine-tuned GPT-4o-mini that turns unstructured construction estimate PDFs into ERP-ready JSON, with a weekly retraining pipeline that adapts automatically.</p>
           <p class="ref-stack">Fine-tuning, PDF parsing, Django, retraining</p>
         </li>
 
+        <li class="ref" id="ref-3">
+          <span class="ref-n">3</span>
+          <h3 class="ref-title"><a href="https://play.google.com/store/apps/details?id=project.bitlogix.nexuspro&amp;hl=en" target="_blank" rel="noopener">Dr. C</a></h3>
+          <p class="ref-meta">Healthcare, inside the ChughtaiLab app on Google Play</p>
+          <p class="ref-desc">Patient assistant for a large diagnostic lab. It explains lab reports, answers questions about tests, prices and doctors, books home sampling and hands over to telehealth. Each module has its own MCP server, with evals and guardrails around the agent, and patients can also talk to it by voice.</p>
+          <p class="ref-stack">MCP, PydanticAI, Pinecone, OpenAI Realtime, GLM</p>
+        </li>
+
         <li class="ref" id="ref-4">
           <span class="ref-n">4</span>
-          <h3 class="ref-title"><a href="https://play.google.com/store/apps/details?id=project.bitlogix.nexuspro&amp;hl=en" target="_blank" rel="noopener">Dr. C</a></h3>
-          <p class="ref-meta">Healthcare, on Google Play</p>
-          <p class="ref-desc">Conversational clinical agent that analyzes lab reports, performs differential diagnosis and recommends follow-up tests, with voice through VAPI.</p>
-          <p class="ref-stack">MCP, PydanticAI, VAPI, GLM</p>
+          <h3 class="ref-title"><a href="https://play.google.com/store/apps/details?id=uk.co.softbytes.expensetracker" target="_blank" rel="noopener">MoniLoop</a></h3>
+          <p class="ref-meta">Personal finance, my own product, on Google Play and the web</p>
+          <p class="ref-desc">Expense and budget app I built on my own, because I had trouble tracking my own spending. It handles monthly budgets, shared family budgets and splitting costs with friends. I also built its MCP server, so you can ask about your money or add an expense from Claude or ChatGPT.</p>
+          <p class="ref-stack">MCP server, LangGraph, Next.js, Supabase, React Native</p>
         </li>
 
         <li class="ref" id="ref-5">
           <span class="ref-n">5</span>
+          <h3 class="ref-title"><a href="https://www.nanites.ai/" target="_blank" rel="noopener">Nanites</a></h3>
+          <p class="ref-meta">Network operations, live at nanites.ai</p>
+          <p class="ref-desc">Agent that investigates network faults on its own: it reads monitoring data, reasons through the likely causes and proposes the fix, so engineers spend less time diagnosing.</p>
+          <p class="ref-stack">LangGraph, ReAct agent, LangSmith, Grafana</p>
+        </li>
+
+        <li class="ref" id="ref-6">
+          <span class="ref-n">6</span>
+          <h3 class="ref-title"><span>Cococure</span></h3>
+          <p class="ref-meta">Hospitality, private project</p>
+          <p class="ref-desc">Concierge for restaurants and nightclubs that works on WhatsApp and phone calls. It answers guests, checks availability and makes the booking. It has handled 300+ conversations and created 200+ bookings, and freed the person who used to do this full time.</p>
+          <p class="ref-stack">MCP, PydanticAI, WATI, RetellAI, FastAPI</p>
+        </li>
+
+        <li class="ref" id="ref-7">
+          <span class="ref-n">7</span>
+          <h3 class="ref-title"><span>Project Parse</span></h3>
+          <p class="ref-meta">Finance operations, private project</p>
+          <p class="ref-desc">Turns invoices and purchase orders into clean JSON. Fine-tuning Gemini Flash took field accuracy from 50-60% to 96%, and corrected documents go into the next training run.</p>
+          <p class="ref-stack">Gemini fine-tuning, Google Cloud, Django, Celery</p>
+        </li>
+
+        <li class="ref" id="ref-8">
+          <span class="ref-n">8</span>
+          <h3 class="ref-title"><a href="https://gryter.com/" target="_blank" rel="noopener">Gryter</a></h3>
+          <p class="ref-meta">Fitness, live on the App Store and Google Play</p>
+          <p class="ref-desc">AI strength coach that I co-built. It makes a training plan from your goal, schedule and equipment, then adjusts each session based on what you log and explains why.</p>
+        </li>
+
+        <li class="ref" id="ref-9">
+          <span class="ref-n">9</span>
           <h3 class="ref-title"><a href="https://play.google.com/store/apps/details?id=com.myvisitcompanion&amp;hl=en_SG" target="_blank" rel="noopener">Doctor Notes</a></h3>
           <p class="ref-meta">Healthcare, on Google Play</p>
           <p class="ref-desc">Transcribes medical consultations into two structured reports: a clinical note for the doctor and a plain-language summary for the patient, with specialty-specific prompt tracks.</p>
           <p class="ref-stack">AssemblyAI, PromptLayer, LangChain, Django</p>
         </li>
 
-        <li class="ref" id="ref-6">
-          <span class="ref-n">6</span>
+        <li class="ref" id="ref-10">
+          <span class="ref-n">10</span>
           <h3 class="ref-title"><span>Good Boi</span></h3>
           <p class="ref-meta">Pet care, private project</p>
           <p class="ref-desc">Automated appointment system for pet stores that connects GHL and MoeGo through MCP, handling scheduling, confirmations and follow-ups end to end with zero human touch.</p>
           <p class="ref-stack">Claude, MCP, PydanticAI, GHL</p>
         </li>
 
-        <li class="ref" id="ref-7">
-          <span class="ref-n">7</span>
-          <h3 class="ref-title"><a href="https://ojiyo.ai/" target="_blank" rel="noopener">Ojiyo</a></h3>
-          <p class="ref-meta">Recommendations, live at ojiyo.ai</p>
-          <p class="ref-desc">Personalized recommendation system built on pgvector and Qwen. MMR (maximal marginal relevance) search keeps suggestions diverse instead of repetitive.</p>
-          <p class="ref-stack">pgvector, Qwen, MMR search, RAG</p>
-        </li>
-
-        <li class="ref" id="ref-8">
-          <span class="ref-n">8</span>
+        <li class="ref" id="ref-11">
+          <span class="ref-n">11</span>
           <h3 class="ref-title"><span>Narratize</span></h3>
           <p class="ref-meta">Product innovation, private project</p>
           <p class="ref-desc">Content intelligence platform that ingests documents, extracts insights and generates structured content in multiple formats, with multi-model routing.</p>
           <p class="ref-stack">OpenAI, Anthropic, Mistral, Django, evals</p>
         </li>
 
-        <li class="ref" id="ref-9">
-          <span class="ref-n">9</span>
+        <li class="ref" id="ref-12">
+          <span class="ref-n">12</span>
           <h3 class="ref-title"><a href="https://askmuslim.ai/" target="_blank" rel="noopener">AskMuslim.ai</a></h3>
           <p class="ref-meta">Islamic advisory, live at askmuslim.ai</p>
           <p class="ref-desc">Authenticated advisory chatbot with RAG over curated religious texts. It gives source-grounded answers to spiritual and legal questions, with full citation traceability.</p>
           <p class="ref-stack">RAG, Pinecone, OpenAI, Chainlit, LiteralAI</p>
         </li>
 
-        <li class="ref" id="ref-10">
-          <span class="ref-n">10</span>
+        <li class="ref" id="ref-13">
+          <span class="ref-n">13</span>
           <h3 class="ref-title"><a href="https://booosted.com/" target="_blank" rel="noopener">Booosted</a></h3>
           <p class="ref-meta">Chatbot platform, live at booosted.com</p>
           <p class="ref-desc">Upload PDFs or point it at any URL and get a context-aware assistant you can embed on your own website.</p>
           <p class="ref-stack">RAG, LangChain, pgvector, LangSmith</p>
         </li>
 
-        <li class="ref" id="ref-11">
-          <span class="ref-n">11</span>
+        <li class="ref" id="ref-14">
+          <span class="ref-n">14</span>
           <h3 class="ref-title"><a href="https://zendash.com/" target="_blank" rel="noopener">ZenDash</a></h3>
           <p class="ref-meta">Business analytics, live at zendash.com</p>
           <p class="ref-desc">AI-native analytics platform that puts business metrics in one dashboard, so non-technical teams can query their own data in plain language without writing SQL.</p>
           <p class="ref-stack">LangChain, OpenAI, data analytics</p>
         </li>
 
-        <li class="ref" id="ref-12">
-          <span class="ref-n">12</span>
+        <li class="ref" id="ref-15">
+          <span class="ref-n">15</span>
           <h3 class="ref-title"><a href="https://recruitment-app-by-sortup.streamlit.app/" target="_blank" rel="noopener">Recruitment App</a></h3>
-          <p class="ref-meta">Recruiting, live demo on Streamlit</p>
+          <p class="ref-meta">Recruiting, demo on Streamlit</p>
           <p class="ref-desc">Resume screener that takes a job description and a batch of CVs, then scores and ranks candidates automatically, cutting initial screening from hours to seconds.</p>
           <p class="ref-stack">Gemini, LangChain, Supabase, Streamlit</p>
         </li>
       </ol>
+    </div>
+  </section>
+
+  <section class="wrap section" id="open-source" aria-labelledby="oss-h">
+    <div class="grid">
+      <div class="g-side">
+        <h2 id="oss-h">Open source</h2>
+        <p class="note">Tools I publish, and fixes I send to other projects.</p>
+      </div>
+      <div class="g-main">
+        <ul class="tools" role="list">
+          <li>
+            <h3 class="tool-title"><a class="link" href="https://github.com/z4forzubair/daily-review" target="_blank" rel="noopener">daily-review</a></h3>
+            <p class="tool-desc">Reviews a team’s daily commits, or one pull request, against the project’s own plan and docs. Works in Claude Code, Codex and Cursor.</p>
+          </li>
+          <li>
+            <h3 class="tool-title"><a class="link" href="https://github.com/z4forzubair/codebase-docs" target="_blank" rel="noopener">codebase-docs</a></h3>
+            <p class="tool-desc">Writes docs for an existing codebase from the code itself, so coding agents and new developers can find their way around.</p>
+          </li>
+          <li>
+            <h3 class="tool-title"><a class="link" href="https://github.com/z4forzubair/leads-crm" target="_blank" rel="noopener">leads-crm</a></h3>
+            <p class="tool-desc">A sales CRM that lives inside Claude. Claude logs leads, messages and follow-ups while you chat.</p>
+          </li>
+          <li>
+            <h3 class="tool-title"><a class="link" href="https://github.com/z4forzubair/market-sizer" target="_blank" rel="noopener">market-sizer</a></h3>
+            <p class="tool-desc">Researches how big a market is and gives a source for every number it finds.</p>
+          </li>
+        </ul>
+        <p class="merged">I also have 30+ pull requests merged into other open-source projects, including <a class="link" href="https://github.com/modelcontextprotocol/typescript-sdk/pull/3404" target="_blank" rel="noopener">MCP TypeScript SDK</a>, <a class="link" href="https://github.com/langgenius/dify/pull/47552" target="_blank" rel="noopener">Dify</a>, <a class="link" href="https://github.com/python-pillow/Pillow/pull/11028" target="_blank" rel="noopener">Pillow</a>, <a class="link" href="https://github.com/Unstructured-IO/unstructured/pull/4975" target="_blank" rel="noopener">Unstructured</a>, <a class="link" href="https://github.com/opendatalab/MinerU/pull/5897" target="_blank" rel="noopener">MinerU</a>, <a class="link" href="https://github.com/mindee/doctr/pull/2290" target="_blank" rel="noopener">docTR</a>, <a class="link" href="https://github.com/comet-ml/opik/pull/10643" target="_blank" rel="noopener">Opik</a>, <a class="link" href="https://github.com/embeddings-benchmark/mteb/pull/6556" target="_blank" rel="noopener">MTEB</a>, <a class="link" href="https://github.com/HKUDS/RAG-Anything/pull/595" target="_blank" rel="noopener">RAG-Anything</a> and <a class="link" href="https://github.com/assafelovic/gpt-researcher/pull/2607" target="_blank" rel="noopener">GPT Researcher</a>.</p>
+      </div>
     </div>
   </section>
 
@@ -523,7 +587,7 @@
       </div>
       <div class="g-main prose">
         <p>I’ve been building software for 8+ years, and for the last 3+ I’ve focused on GenAI in production. Most of that work happens after the demo: the orchestration, evals and plumbing that keep a system running once real clients depend on it.</p>
-        <p>My core areas are multi-agent systems, RAG architecture and document intelligence. I’ve <span class="claim">fine-tuned models for construction ERP extraction</span><sup class="cites"><a href="#ref-3" data-source="Estimate AI, squidpdfai.com" aria-label="Project 3: Estimate AI">3</a></sup>, <span class="claim">shipped voice agents for medical transcription</span><sup class="cites"><a href="#ref-4" data-source="Dr. C, on Google Play" aria-label="Project 4: Dr. C">4</a><a href="#ref-5" data-source="Doctor Notes, on Google Play" aria-label="Project 5: Doctor Notes">5</a></sup>, and <span class="claim">built MCP-based automation for live booking systems</span><sup class="cites"><a href="#ref-6" data-source="Good Boi, private project" aria-label="Project 6: Good Boi">6</a></sup>.</p>
+        <p>My core areas are multi-agent systems, RAG architecture and document intelligence. I’ve <span class="claim">fine-tuned models that read construction estimates and invoices</span><sup class="cites"><a href="#ref-2" data-source="Estimate AI, squidpdfai.com" aria-label="Project 2: Estimate AI">2</a><a href="#ref-7" data-source="Project Parse, private project" aria-label="Project 7: Project Parse">7</a></sup>, <span class="claim">shipped voice and transcription systems for healthcare</span><sup class="cites"><a href="#ref-3" data-source="Dr. C, on Google Play" aria-label="Project 3: Dr. C">3</a><a href="#ref-9" data-source="Doctor Notes, on Google Play" aria-label="Project 9: Doctor Notes">9</a></sup>, and <span class="claim">built MCP-based agents for live booking systems</span><sup class="cites"><a href="#ref-6" data-source="Cococure, private project" aria-label="Project 6: Cococure">6</a><a href="#ref-10" data-source="Good Boi, private project" aria-label="Project 10: Good Boi">10</a></sup>.</p>
         <p>I can take a product from a whiteboard idea to a deployed system. If you need a technical co-thinker for early scoping, or a senior engineer to own delivery end to end, I do both.</p>
       </div>
     </div>
@@ -537,19 +601,19 @@
       <dl class="g-main stack">
         <div>
           <dt>Orchestration and agents</dt>
-          <dd>LangGraph, LangChain, PydanticAI, ReAct, MCP servers</dd>
+          <dd>LangGraph, LangChain, PydanticAI, ReAct, MCP servers, n8n</dd>
         </div>
         <div>
           <dt>Models and evals</dt>
-          <dd>OpenAI, Claude, Gemini, DeepSeek, Kimi, GLM, LangSmith, fine-tuning</dd>
+          <dd>OpenAI, Claude, Gemini, DeepSeek, Kimi, GLM, LangSmith, Logfire, fine-tuning</dd>
         </div>
         <div>
           <dt>Vector and backend</dt>
-          <dd>FastAPI, Django, pgvector, Pinecone, ChromaDB, Supabase, Docker</dd>
+          <dd>FastAPI, Django, pgvector, Pinecone, ChromaDB, Supabase, TypeScript, Docker, AWS</dd>
         </div>
         <div>
           <dt>Voice and integrations</dt>
-          <dd>VAPI, RetellAI, AssemblyAI, WATI, GHL, Streamlit, Vercel</dd>
+          <dd>OpenAI Realtime, RetellAI, AssemblyAI, WATI, GHL, Streamlit, Vercel</dd>
         </div>
       </dl>
     </div>
@@ -565,8 +629,8 @@
         <div class="actions">
           <a class="button" href="https://calendly.com/zubair-r-sortup/30min" target="_blank" rel="noopener">Book a free 30-minute call</a>
           <span class="email">
-            <a class="link" href="mailto:zubair.r.sortup@gmail.com">zubair.r.sortup@gmail.com</a>
-            <button type="button" class="copy" data-copy="zubair.r.sortup@gmail.com" aria-live="polite">Copy</button>
+            <a class="link" href="mailto:mzubair.genai@gmail.com">mzubair.genai@gmail.com</a>
+            <button type="button" class="copy" data-copy="mzubair.genai@gmail.com" aria-live="polite">Copy</button>
           </span>
         </div>
         <ul class="elsewhere" role="list">
